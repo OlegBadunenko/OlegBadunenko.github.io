@@ -229,7 +229,8 @@ Analysis***, 2013, [DOI
 
 Downsizing in the German Chemical Manufacturing Industry During the
 1990s. Why Is Small Beautiful? ***Small Business
-Economics***, 2010,
+Economics***, 2010, [DOI
+ <img src="mal/doi.png"  width="12" height="12">](http://dx.doi.org/10.1007/s11187-008-9142-x)
 
 Soaring Dragons, Roaring Tigers, and Growling Bears: Determinants of
 Regional Growth and Convergence in China, India, and Russia (w/
@@ -344,4 +345,4 @@ for Stata (codes @ [Stata Journal](https://doi.org/10.1177/1536867X19893640), [<
 [Download curriculum
 vitae](https://drive.proton.me/urls/M4FWGH11DW#y9Va0i1jrmxs)
 
-Updated: 6 Nov 2026
+Updated: 18 Dec 2026
