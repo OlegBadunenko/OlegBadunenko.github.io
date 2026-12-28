@@ -144,7 +144,7 @@ Research***, 2016, [DOI
 
 Bank Competition, Financial Stability, and Oil Prices 
 (w/ Sara Alfaihani and Shabbar Jaffry), 
-***International Journal of Finance \& Economics***, 2027
+***International Journal of Finance & Economics***, 2027
 
 Worldwide well-being efficiency and its determinants: New insights from the Ordered Probit Stochastic Frontier Model (w/ José M. Cordero
 and Subal C. Kumbhakar), ***Economic
@@ -165,8 +165,8 @@ Astrid Cullmann and Maria Nieswand), ***Energy Economics***, 2025, [DOI
 
 Market Power, Optimal Scale and Competition Promotion in Banking: 
 Analysis in the GCC Region (w/ Sara Alfaihani and
-Shabbar Jaffry), ***International Journal of Finance and 
-Economics***, 2024, [DOI
+Shabbar Jaffry), 
+***International Journal of Finance & Economics***, 2024, [DOI
  <img src="mal/doi.png"  width="12" height="12">](https://doi.org/10.1002/ijfe.2990)
 
 Does Inequality Migrate? The Development of Income Inequality across
