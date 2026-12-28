@@ -142,6 +142,10 @@ Research***, 2016, [DOI
 
 ### Other Publications
 
+Bank Competition, Financial Stability, and Oil Prices 
+(w/ Sara Alfaihani and Shabbar Jaffry), 
+***International Journal of Finance \& Economics***, 2027
+
 Worldwide well-being efficiency and its determinants: New insights from the Ordered Probit Stochastic Frontier Model (w/ José M. Cordero
 and Subal C. Kumbhakar), ***Economic
 Modelling***, 2026, [DOI
@@ -280,9 +284,6 @@ Press***, [DOI
 
 ### Current Projects and R&R Requested
 
-Bank Competition, Financial Stability, and Oil Prices (w/ Sara
-Alfaihani and Shabbar Jaffry), RR
-
 Why Do Workers Avoid the Private Sector? (w/ Mohamed Almannaei and Shabbar Jaffry)
 
 Performance-Based Funding and University Efficiency  (w/ Gaetano Francesco Coppeta), RR
@@ -345,4 +346,4 @@ for Stata (codes @ [Stata Journal](https://doi.org/10.1177/1536867X19893640), [<
 [Download curriculum
 vitae](https://drive.proton.me/urls/M4FWGH11DW#y9Va0i1jrmxs)
 
-Updated: 18 Dec 2026
+Updated: 28 Dec 2026
