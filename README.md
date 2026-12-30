@@ -207,7 +207,7 @@ Persistent and transient inefficiency in adult education
  <img src="mal/doi.png"  width="12" height="12">](https://doi.org/10.1007/s00181-020-01966-5)
 
 The effect of restructuring electricity distribution systems on firms' 
-persistent and transient efficiency: The case of Germany  
+persistent and transient efficiency: The case of Germany
 (w/ Astrid Cullmann, Subal C. Kumbhakar, Maria Nieswand), 
 ***Energy Journal***, 2021, [DOI
  <img src="mal/doi.png"  width="12" height="12">](https://doi.org/10.5547/01956574.42.4.obad)
